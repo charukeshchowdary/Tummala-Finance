@@ -1,2 +1,0 @@
-# Tummala-Finance
-Tummala Finance
